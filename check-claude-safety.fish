@@ -1,6 +1,6 @@
 function check-claude-safety
     set -l expected $SAFE_CLAUDE_IP
-    set -l actual (curl -s https://ifconfig.me)
+    set -l actual (curl -s api.ipify.org)
 
     if test "$actual" = "$expected"
         echo "check-claude-safety: OK"
